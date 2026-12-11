@@ -1,0 +1,17 @@
+Package: nsql
+Architecture: amd64
+Version: 0.1.14-1
+Priority: optional
+Section: database
+Maintainer: fredrir <fhansteen@gmail.com>
+Installed-Size: 16629
+Recommends: neovim
+Filename: pool/main/nsql/nsql_0.1.14-1_amd64.deb
+Size: 6982000
+MD5sum: 20cc30e60e169d1ca24f6ddf11e5e54f
+SHA1: 905ec52adc2172420f330302dcba0a06f55a9dca
+SHA256: 6297b4a600eccc6a70e7beefd2281e9c0c0932bced12a03a1aab67da40603978
+SHA512: f02e5728126c56082c41838b65fddaf3d0de8e7c9099032498284d83543332b0eb997390aac0a51595cd8c9ce239d8fd3cdf2f466385d2cfd88a36ff412660c5
+Homepage: https://github.com/fredrir/nsql
+Description: Run SQL from your terminal, composed in your real neovim — without taking over the screen.
+

@@ -1,0 +1,29 @@
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 21:09:02 +0000
+Description: fredrir packages
+Label: fredrir
+Origin: fredrir
+Suite: stable
+MD5Sum:
+ b5881a448978211de357b0c37255fce5              682 main/binary-amd64/Packages
+ f109b5baaaf70e413d3a2e8b5851fd98              502 main/binary-amd64/Packages.gz
+ 9c7602d936192b707726af81bcff1314              682 main/binary-arm64/Packages
+ f61044d0e6784e2054531a1cf09d2fff              502 main/binary-arm64/Packages.gz
+SHA1:
+ f7af444931a55922f74b9afc8294a83801de243b              682 main/binary-amd64/Packages
+ 80ba99cf043fbae6ebd87f3043c345a958d686b0              502 main/binary-amd64/Packages.gz
+ 7ef72aaf31f3c27b159ee5d2bc3aa808eebb88c8              682 main/binary-arm64/Packages
+ 893a1275bb88970a78f698b63b95a8ba283a001c              502 main/binary-arm64/Packages.gz
+SHA256:
+ 9844a8f1ed5ca4111b92ecab134cdf78da378190705afb60601a229f9afceae5              682 main/binary-amd64/Packages
+ 349c3d4be86cd3c56858ac5d70aa6e35a310234c581c95ccd4d4a89f9b39f385              502 main/binary-amd64/Packages.gz
+ 21982d0c1ff51dc9b570ca5c0a80a2ca1c7e8cb3c7de4352ccc590cf08386c55              682 main/binary-arm64/Packages
+ ed0f94962f3f454ee6cb59adc544cfaa76ed7da7bb0e2cdd0095f8df832c32b7              502 main/binary-arm64/Packages.gz
+SHA512:
+ 3786c3e0032db7438c968f01458744853c001d4dddf7d9d8ab7d37967abada4a0e67ac1f0a863a2d4c69ceaa2ed6af328c6c2e7f33aa4ef6224ca777e902ae7f              682 main/binary-amd64/Packages
+ d3377656b18c88f1147da87f160d49954cb6d04fd3b6d67f6738c4b3d3e243eb7198c670aa61936d88bedf842180de5139990427ef809f0100b55a8ca025af47              502 main/binary-amd64/Packages.gz
+ e760b81245eaa504e5e252f83289d05de7784834f9085563b37f2876c48845a952f43e9b1710a04891777fe057dff80ff3cf5e5fd0e309f2dbabdf48b5b5de0e              682 main/binary-arm64/Packages
+ d45f86e59f8e9f7e7fa418070e54a60ba7535be9ace74e555501dcdbf42867a402851c54ca56fea8937f8b4979ac5686f89fb5d7846c96421c02393b0fdfdfb6              502 main/binary-arm64/Packages.gz
