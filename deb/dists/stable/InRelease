@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 11:10:11 +0000
+Description: fredrir packages
+Label: fredrir
+Origin: fredrir
+Suite: stable
+MD5Sum:
+ f2abe8d3ef2adb9b797a94f622e1df97              682 main/binary-amd64/Packages
+ a8d2dc736c7c8bb5f9b8a5b3a648d482              503 main/binary-amd64/Packages.gz
+ 4cbc0590bd8be12624c93d26be36b936              682 main/binary-arm64/Packages
+ fae4bd58eaab9b301e31c05c997500e3              503 main/binary-arm64/Packages.gz
+SHA1:
+ f1dd2f407317f92ce982804c558e37cc42283226              682 main/binary-amd64/Packages
+ 90a049e952737f4b7478be8b6d0e7b9a082a9482              503 main/binary-amd64/Packages.gz
+ f989a7dc94f924ad7a632645296d0ccab6df20a4              682 main/binary-arm64/Packages
+ e159cf8d463b793b279ce6233e527899fc487458              503 main/binary-arm64/Packages.gz
+SHA256:
+ cde6e75f0f54db342d2451ae7263b729809e6cad2d5ea0fa6551ef7e102b5228              682 main/binary-amd64/Packages
+ 3519905538747c3be06ee7ccd16cb3299d79e8aec7dc1e2b48a63e7cd32cf454              503 main/binary-amd64/Packages.gz
+ 4508f5190689fd2276337f27dc08c060bfed2ecd5b34750e47bd2b9c20cb00b2              682 main/binary-arm64/Packages
+ 09f0a8e5203e839ec77ad057b447f3ae2fdc0dbbdd96911b80333d268b83d945              503 main/binary-arm64/Packages.gz
+SHA512:
+ be2d3d71c59468a499791ef11e56c151248d3cce9bb09ccc0f64a834dde309ac8819536844bbfd653a02d39349c2da974f2f7d2938a868f5b3a5881534c5945c              682 main/binary-amd64/Packages
+ 98bb6d72518cb6efe224ef593b07b30425864183c8b789e40e416e0da6113a292219edbcee387bb1b58ceb1657afc48f41e9c6100084ea158b2c274522ebddc9              503 main/binary-amd64/Packages.gz
+ 885f7aa5ebbe414875847b3a45ddfbea6d1b3c61bc234ced4e7f755232decc9ece7e269ee600905f220166a4bfcbef9fb25e4d9142f3988309a3d0b87cce6c63              682 main/binary-arm64/Packages
+ 61be0feb8780d0437e8a427970194763b93babd9677b6e4615d514639e0db49888873aee7bfe3be771f1d4ba566d4aae6b28f3e08d8500fb0e3eabe9922f8e50              503 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE7AcNEQ2jgPpbc1pMqmKM8lLma7sFAmsvoJMACgkQqmKM8lLm
+a7vWyw/9GhbDNZVSpxjtstwRmpmyYDnwprU5PaVis6BksdUTx+FKXnSWh5FMLUWd
+jOKddunxNs9Twcdygz7fU4aRb859F+bqAezfl7djWKvwaeWfJoB3kTJMaCXygVyW
+ipqAPckHkCWleyRNTGWg7tu5syKbrqU9TqtHl6Ueb6270gGItmFk2AkfOx98p9v9
+/DnXVYWqS4dUezwrJNGsz82r3uCK7hIlTSkUVxVKLaZgTjiDmtQdJG3ocpbSYpNj
+Dvocnayc89BgPA6Bs6HG50QV9btBZX5d15o5LPkB0NmcpkTJCKmphOxGIq4ngvMx
+5XCqMGZ+U1oJHfIn31lR0QHbetv64fVuQieiNxkgKV1DUJT6nR2FUrCD4stQThfy
+cmEvbx7/LOodRkt8SBI+DvlM6uOnYoJSY1Hoq1jk/YZ4EHwbQYlklB4+le+GNk5E
+OEtEB3z56jnFsZb8MXKwPmNiVu9WJMY95xf9xKoN2GApqeTmKOK9Rul4bArypeaM
+w5+PJ1xbG4pkWCyCLUu2s4G6dAFtivVSMqjlEHQMnrg5ydpdp1+6NkxHs4soAWRs
+iWeqqykslJ5LHzTJEcO8bbZj+NSKLY95TVJ45G/TXPgWkKdS9qjPKoS23RUF9zo2
+ijoSXu9JnWDwITPIRxOM0AXUhN1or0WDq/8t5DiZ22tnrHOb/Kk=
+=XjLf
+-----END PGP SIGNATURE-----
